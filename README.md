@@ -41,7 +41,16 @@ The CLI will automatically:
 ## 📦 Installation
 
 ### **Recommended: Global Installation with pipx**
+```bash
+cd /Users/pinkleshparjapati/Desktop/fastapi-create-project
+pip install .
 
+# Verify
+fastapi-create-project --help
+```
+
+
+### **Alternative: Global Installation with pip**
 ```bash
 # Install pipx (if you don't have it)
 python -m pip install --user pipx
@@ -52,16 +61,6 @@ cd /Users/pinkleshparjapati/Desktop/fastapi-create-project
 pipx install .
 
 # Done! Use from anywhere
-fastapi-create-project --help
-```
-
-### **Alternative: Global Installation with pip**
-
-```bash
-cd /Users/pinkleshparjapati/Desktop/fastapi-create-project
-pip install .
-
-# Verify
 fastapi-create-project --help
 ```
 
