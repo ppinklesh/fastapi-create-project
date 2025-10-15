@@ -5,14 +5,14 @@ with open("README.md", "r", encoding="utf-8") as fh:
     long_description = fh.read()
 
 setup(
-    name="fastapi-scaffold",
+    name="fastapi-create-project",
     version="0.1.0",
-    author="Your Name",
-    author_email="your.email@example.com",
-    description="A CLI tool to generate FastAPI project scaffolding",
+    author="Pinklesh Parjapati",
+    author_email="ppinklesh@gmail.com",
+    description="Automated FastAPI project generator with complete setup - creates scaffolding, venv, installs dependencies, and initializes database",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/yourusername/fastapi-scaffold",
+    url="https://github.com/pinkleshparjapati/fastapi-create-project",
     packages=find_packages(),
     classifiers=[
         "Development Status :: 3 - Alpha",
@@ -31,10 +31,26 @@ setup(
         "typer>=0.9.0",
         "rich>=13.0.0",
     ],
+    keywords=[
+        "fastapi",
+        "scaffold",
+        "generator",
+        "cli",
+        "boilerplate",
+        "template",
+        "project-generator",
+        "alembic",
+        "sqlalchemy",
+        "poetry",
+    ],
     entry_points={
         "console_scripts": [
             "fastapi-create-project=fastapi_scaffold.cli:main",
         ],
+    },
+    project_urls={
+        "Bug Reports": "https://github.com/pinkleshparjapati/fastapi-create-project/issues",
+        "Source": "https://github.com/pinkleshparjapati/fastapi-create-project",
     },
 )
 

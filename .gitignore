@@ -21,6 +21,9 @@ wheels/
 *.egg
 MANIFEST
 
+# PyPI
+.pypirc
+
 # Virtual Environment
 venv/
 env/
