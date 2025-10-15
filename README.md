@@ -40,7 +40,7 @@ The CLI will automatically:
 
 ## 📦 Installation
 
-### **Recommended: Global Installation with pipx**
+### **Recommended: Global Installation with pip**
 ```bash
 cd /Users/pinkleshparjapati/Desktop/fastapi-create-project
 pip install .
@@ -50,7 +50,7 @@ fastapi-create-project --help
 ```
 
 
-### **Alternative: Global Installation with pip**
+### **Alternative: Global Installation with pipx**
 ```bash
 # Install pipx (if you don't have it)
 python -m pip install --user pipx
