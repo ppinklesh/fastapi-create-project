@@ -78,12 +78,12 @@ pip install -e .  # -e = editable mode, changes reflect immediately
 
 If you installed with pipx:
 ```bash
-pipx uninstall fastapi-scaffold
+pipx uninstall fastapi-create-project
 ```
 
 If you installed with pip:
 ```bash
-pip uninstall fastapi-scaffold
+pip uninstall fastapi-create-project
 ```
 
 **Note:** You don't need to install Poetry globally! The CLI installs it automatically in each project.
